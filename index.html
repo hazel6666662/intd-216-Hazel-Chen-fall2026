@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="preconnect"
+  href="https://fonts.googleapis.com">
+  <link rel="preconnect"
+  href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Night Watch Alarm</title>
+</head>
+
+<body>
+
+  <header>
+    <img src="images/hero.jpg" alt="Night Watch Alarm glowing beside a sleeping soldier."
+    width="1200" height="600">
+
+    <h1>Night Watch Alarm</h1>
+    <p>A Visual Countdown for Night-Shift Duty Changes</p>
+
+    <nav>
+      <ul>
+        <li><a href="#what-it-is">What it is</a></li>
+        <li><a href="#who-its-for">Who it's for</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#the-remix">The remix</a></li>
+        <li><a href="#how-it-was-made">How it was made</a></li>
+        <li><a href="#source">Source on GitHub</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="what-it-is">
+      <h2>What it is</h2>
+      <p>Night Watch Alarm is a small sunrise alarm clock designed to help soldiers wake up on time for their night-watch shifts without relying on others. Unlike a traditional alarm clock, it combines a countdown timer with gradual lighting. As the next shift approaches, the LED lights slowly become brighter, similar to a sunrise. When the countdown ends, the lights flash to remind the user that it is time to wake up. The LCD screen at the bottom displays the remaining time.</p>
+
+     <p>The alarm has a sloped front panel, making the lights easy to see when placed beside a bed. Its wooden enclosure also includes a handle at the top, allowing users to carry and move it easily.</p>
+
+     <p>The main purpose of Night Watch Alarm is to help soldiers wake up independently while minimizing disturbance to others. It aims to make night-watch shift changes less stressful and easier to manage.</p>
+      
+    </section>
+
+    <section id="who-its-for">
+      <h2>Who it's for</h2>
+      <p>Night Watch Alarm is designed for Korean soldiers who need to wake up at specific times for their night-watch duties. During military service, soldiers take turns standing guard at night, which means they often need to wake up while others are still sleeping. Since soldiers usually share sleeping spaces, traditional alarms may be too loud and disturb others who are resting. In addition, mobile phone use is restricted, and remote locations may have unreliable signals, so they need a more suitable way to wake up on time.</p>
+
+      <p>Without a suitable personal alarm, soldiers may need to rely on their teammates to wake them up before their shifts. Being responsible for waking up a superior can also create extra pressure, especially when they worry about failing to wake them up on time. Therefore, Night Watch Alarm is designed to help soldiers manage their night-watch schedules independently while minimizing disturbance to others and reducing unnecessary stress beyond their military duties.</p>
+
+      <figure>
+        <img src="images/who.jpg" alt="A soldier sleeping beside the Night Watch Alarm in a military dormitory." width="720" height="405" loading="lazy">
+        <figcaption>Night Watch Alarm is designed for soldiers sharing sleeping spaces.
+        </figcaption>
+      </figure>
+
+    </section>
+
+    <section id="how-it-works">
+      <h2>How it works</h2>
+
+     <h3><span class="step-number">1</span> Start the Countdown</h3>
+     <p>Night Watch Alarm uses a countdown timer, LED lights, an LCD screen, and a tilt sensor to help soldiers wake up on time for their night-watch shifts. To start the countdown, the user simply tilts the device. The LCD screen then displays the remaining time, allowing users to check how long they have before their next shift.</p>
+
+     <h3><span class="step-number">2</span> Gradual Lighting and Wake-up Alert</h3>
+     <p>When there are 10 minutes left, the circular LED lights slowly turn on and gradually increase in brightness, creating an effect similar to a sunrise. This aims to help users wake up more gently instead of being suddenly disturbed by bright light. Once the countdown reaches zero, the LED lights flash at full brightness as a final reminder. This allows soldiers to wake up without relying on sound.</p>
+
+     <h3><span class="step-number">3</span> Reset for the Next Shift</h3>
+     <p>After waking up, the user can tilt the device again to start a new countdown for the next shift. This makes the alarm easy to reset without going through complicated settings.</p>
+
+      <figure>
+        <img src="images/how.jpg" alt="The Night Watch Alarm counting down, gradually lighting up before wake-up time, and being tilted again to start the next countdown." width="720" height="405" loading="lazy">
+        <figcaption>From countdown to gradual lighting, the alarm can be tilted again to start the next cycle.</figcaption>
+      </figure>
+
+    </section>
+
+    <section id="the-remix">
+      <h2>The remix</h2>
+      <p>Night Watch Alarm was created by combining two Arduino projects: Project 08, Digital Hourglass, and Project 11, Crystal Ball. Digital Hourglass uses a tilt sensor and LED lights to create a visual timer, while Crystal Ball uses an LCD screen to display important information directly to the user.</p>
+
+     <p>We combined the main features of these two projects to create a new alarm device. From Digital Hourglass, we kept the tilt-based interaction and timer function, but changed the LED lights to gradually increase in brightness instead of simply indicating time. From Crystal Ball, we used the LCD screen to display the remaining countdown time more clearly.</p>
+
+    </section>
+
+    <section id="how-it-was-made">
+      <h2>How it was made</h2>
+      <p>The idea for Night Watch Alarm came from someone who shared their experience of serving in the Korean military. After hearing about the difficulties of waking up for night-watch shifts, we decided to design an alarm to help solve this problem.</p>
+
+      <p>We started by sketching several ideas to explore different shapes and layouts before making our first paper prototype. However, we found several usability problems and design mistakes in the first version. After doing some research, we continued improving the cardboard prototype and adjusting its structure. Next, we started combining the two Arduino projects. We made many changes and encountered several problems during this process. Once we confirmed that the electronics worked properly and could fit inside our cardboard prototype, we began creating the laser-cutting file in Adobe Illustrator. After the first laser-cutting attempt, most of the openings and parts fit correctly, but some details still needed adjustments. After the second cut, all the openings lined up properly. One of the biggest challenges was finding the right placement for the Arduino components inside the enclosure, since we also had to consider all the wires and connections.</p>
+
+      <p>Finally, we spent some time exploring different ideas for the lampshade, including folded paper and wire structures. In the end, we decided to keep the design simple. We felt that soldiers needed something practical and easy to use rather than a device with too many decorative details.</p>
+
+       <figure>
+        <img src="images/made.jpg" alt="The design process of the Night Watch Alarm, showing sketches, material experiments, and the final wooden prototype." width="720" height="405" loading="lazy">
+        <figcaption>From early sketches and paper prototypes to laser cutting and the final wooden prototype.</figcaption>
+      </figure>
+
+    </section>
+
+  </main>
+
+  <footer id="source">
+    <p>Page by Hazel Chen. Device made with Addsyn Kim.</p>
+    <p>INTD 216, Emily Carr University, Fall 2026</p>
+    <p>Hand-code in HTML and CSS.</p>
+    <p><a href="#">Source on GitHub</a></p>
+  </footer>
+
+</body>
+</html>
+
